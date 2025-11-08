@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA 5 Cheat Codes for PC</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>GTA 5 Cheat Codes for PC</h1>
+            <p class="subtitle">Use these codes to enhance your gameplay experience</p>
+        </header>
+
+        <main>
+            <div class="table-container">
+                <table id="cheats-table">
+                    <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Cheat Effect</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cheats-body">
+                        <!-- Table rows will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+        <footer>
+            <p>Enter these codes during gameplay to activate cheats</p>
+        </footer>
+    </div>
+
+    <script>
+        // JSON data for cheat codes
+        const cheatCodes = [
+            { "cheat": "Super Jump", "code": "HOPTOIT" },
+            { "cheat": "Flaming Bullets", "code": "INCENDIARY" },
+            { "cheat": "Explosive Melee Attack", "code": "HOTHANDS" },
+            { "cheat": "Explosive Bullet (Bang Bang)", "code": "HIGHEX" },
+            { "cheat": "Give Parachute", "code": "SKYDIVE" },
+            { "cheat": "Moon Gravity", "code": "FLOATER" },
+            { "cheat": "Drunk Mode", "code": "LIQUOR" },
+            { "cheat": "Recharge Ability", "code": "POWERUP" },
+            { "cheat": "Slow Motion - Enter 3 times for full effect", "code": "SLOWMO" },
+            { "cheat": "Skyfall Launches you into the sky", "code": "SKYFALL" },
+            { "cheat": "Spawn BMX", "code": "BANDIT" },
+            { "cheat": "Spawn Comet", "code": "COMET" },
+            { "cheat": "Spawn PCJ-600 Motorcycle", "code": "ROCKET" },
+            { "cheat": "Spawn Sanchez Dirt Bike", "code": "OFFROAD" },
+            { "cheat": "Spawn Rapid GT", "code": "RAPIDGT" },
+            { "cheat": "Spawn Limo", "code": "VINEWOOD" },
+            { "cheat": "Spawn Trashmaster", "code": "TRASHED" },
+            { "cheat": "Spawn Buzzard Attack Helicopter", "code": "BUZZOFF" },
+            { "cheat": "Spawn Stunt Plane", "code": "BARNSTORM" },
+            { "cheat": "Slow Motion Aiming Enter 3 times for full effect", "code": "DEADEYE" },
+            { "cheat": "Invincibility", "code": "PAINKILLER" },
+            { "cheat": "Slow Down Gameplay", "code": "SLOWMO" },
+            { "cheat": "Max Health & Armor", "code": "TURTLE" },
+            { "cheat": "Fast Run", "code": "CATCHME" },
+            { "cheat": "Fast Swim", "code": "GOTGILLS" },
+            { "cheat": "Raise Wanted Level", "code": "FUGITIVE" },
+            { "cheat": "Lower Wanted Level", "code": "LAWYERUP" },
+            { "cheat": "Change Weather", "code": "MAKEITRAIN" },
+            { "cheat": "Slippery Cars Drifting", "code": "SNOWDAY" },
+            { "cheat": "Duster aeroplane", "code": "FLYSPRAY" },
+            { "cheat": "Duke O'Death car (after the Duel challenge)", "code": "DEATHCAR" },
+            { "cheat": "Seaplane (after the Seaplane challenge)", "code": "EXTINCT" },
+            { "cheat": "Kraken Submarine (after the Wildlife Photography challenge)", "code": "BUBBLES" },
+            { "cheat": "Incendiary bullets", "code": "FIRE" },
+            { "cheat": "Gives you all the weapons in the game", "code": "TOOLUP" }
+        ];
+
+        // Function to populate the table with cheat codes
+        function populateTable() {
+            const tableBody = document.getElementById('cheats-body');
+
+            // Clear any existing rows
+            tableBody.innerHTML = '';
+
+            // Add rows for each cheat code
+            cheatCodes.forEach(item => {
+                const row = document.createElement('tr');
+
+                const codeCell = document.createElement('td');
+                codeCell.textContent = item.code;
+                codeCell.className = 'code-cell';
+
+                const cheatCell = document.createElement('td');
+                cheatCell.textContent = item.cheat;
+
+                row.appendChild(codeCell);
+                row.appendChild(cheatCell);
+
+                tableBody.appendChild(row);
+            });
+        }
+
+        // Populate the table when the page loads
+        document.addEventListener('DOMContentLoaded', populateTable);
+    </script>
+</body>
+
+</html>
